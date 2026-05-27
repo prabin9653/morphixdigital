@@ -1,0 +1,1977 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Morphix Digital - Digital Marketing Agency</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: #0A0F1E;
+  color: #E8ECF4;
+  scroll-behavior: smooth;
+  line-height: 1.6;
+}
+
+body { 
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Header & Navigation */
+header {
+  background: #0A0F1E;
+  border-bottom: 1px solid rgba(255,107,43,0.15);
+  padding: 0.8rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 200;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: fit-content;
+}
+
+.logo-svg {
+  height: 50px;
+  width: auto;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+  margin: 0;
+}
+
+nav a {
+  color: #E8ECF4;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+  position: relative;
+}
+
+nav a:hover {
+  color: #FF6B2B;
+}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-toggle::after {
+  content: '▼';
+  font-size: 10px;
+  margin-left: 6px;
+  transition: transform 0.3s;
+}
+
+.dropdown:hover .dropdown-toggle::after {
+  transform: rotate(180deg);
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background: #141C32;
+  border: 1px solid rgba(255,107,43,0.3);
+  border-radius: 8px;
+  min-width: 220px;
+  top: 100%;
+  left: 0;
+  z-index: 300;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+  margin-top: 0.5rem;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 12px 16px;
+  color: #E8ECF4;
+  text-decoration: none;
+  font-size: 13px;
+  border-bottom: 1px solid rgba(255,107,43,0.1);
+  transition: all 0.3s;
+}
+
+.dropdown-menu a:last-child {
+  border-bottom: none;
+}
+
+.dropdown-menu a:hover {
+  background: rgba(255,107,43,0.15);
+  color: #FF6B2B;
+  padding-left: 20px;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: #FF6B2B;
+  transition: all 0.3s ease;
+  border-radius: 2px;
+  transform-origin: center;
+}
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(10px, 10px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #0A0F1E 0%, #141C32 50%, #0A0F1E 100%);
+  border-bottom: 1px solid rgba(255,107,43,0.2);
+  padding: 6rem 2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0.03;
+  background-image: linear-gradient(#FF6B2B 1px, transparent 1px), linear-gradient(90deg, #FF6B2B 1px, transparent 1px);
+  background-size: 40px 40px;
+  pointer-events: none;
+}
+
+.hero-content {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-family: Georgia, serif;
+  font-style: italic;
+  color: #FF6B2B;
+  margin-bottom: 1rem;
+  letter-spacing: -1px;
+  line-height: 1.2;
+}
+
+.hero-subtitle {
+  font-size: 1.25rem;
+  color: #8892A4;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.tagline {
+  font-size: 13px;
+  letter-spacing: 3px;
+  color: #8892A4;
+  font-family: 'Courier New', monospace;
+  margin-bottom: 3rem;
+  text-transform: uppercase;
+}
+
+.cta-button {
+  display: inline-block;
+  background: #FF6B2B;
+  color: #0A0F1E;
+  padding: 1rem 2.5rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0.5rem;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 15px rgba(255,107,43,0.2);
+}
+
+.cta-button:hover {
+  background: #FFB347;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(255,107,43,0.3);
+}
+
+.cta-button:active {
+  transform: translateY(-1px);
+}
+
+.cta-button.secondary {
+  background: transparent;
+  border: 2px solid #FF6B2B;
+  color: #FF6B2B;
+  box-shadow: none;
+}
+
+.cta-button.secondary:hover {
+  background: rgba(255,107,43,0.15);
+  box-shadow: 0 4px 15px rgba(255,107,43,0.2);
+}
+
+/* Main Sections */
+section {
+  padding: 4rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.hidden-section {
+  display: none;
+}
+
+.hidden-section.active {
+  display: block;
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-family: Georgia, serif;
+  color: #FF6B2B;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #8892A4;
+  margin-bottom: 3rem;
+  font-size: 1.1rem;
+}
+
+/* Services Grid */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.service-card {
+  background: #141C32;
+  border: 1px solid rgba(255,107,43,0.15);
+  padding: 2rem;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.service-card:hover {
+  border-color: rgba(255,107,43,0.4);
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.service-icon {
+  font-size: 2.5rem;
+  color: #FF6B2B;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.service-card h3 {
+  font-family: Georgia, serif;
+  color: #FF6B2B;
+  font-size: 1.3rem;
+  margin-bottom: 0.8rem;
+}
+
+.service-card p {
+  color: #C8D0DC;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+/* Service Details */
+.service-detail {
+  background: #141C32;
+  border: 1px solid rgba(255,107,43,0.15);
+  border-radius: 12px;
+  padding: 3rem;
+  margin-bottom: 3rem;
+}
+
+.service-detail h3 {
+  color: #FF6B2B;
+  font-family: Georgia, serif;
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.service-detail p {
+  color: #C8D0DC;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.service-detail h4 {
+  color: #FF6B2B;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  font-family: Georgia, serif;
+  font-size: 1.2rem;
+}
+
+.service-detail ul {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 2rem;
+}
+
+.service-detail li {
+  color: #C8D0DC;
+  padding-left: 2rem;
+  margin-bottom: 0.8rem;
+  position: relative;
+  font-size: 14px;
+}
+
+.service-detail li:before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: #FF6B2B;
+  font-weight: bold;
+}
+
+/* Stats Section */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 2rem;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.stat {
+  padding: 1.5rem;
+}
+
+.stat-value {
+  font-size: 2.5rem;
+  font-family: Georgia, serif;
+  color: #FF6B2B;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  color: #C8D0DC;
+  font-size: 13px;
+}
+
+/* Case Studies */
+.case-studies {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.case-study {
+  background: #141C32;
+  border-left: 4px solid #FF6B2B;
+  border-radius: 0 8px 8px 0;
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+.case-study:hover {
+  transform: translateX(8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.case-study h3 {
+  color: #FF6B2B;
+  margin-bottom: 0.5rem;
+  font-family: Georgia, serif;
+}
+
+.case-study .client {
+  color: #8892A4;
+  font-size: 13px;
+  margin-bottom: 1rem;
+}
+
+.case-study p {
+  color: #C8D0DC;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Testimonials */
+/* Lead Form */
+.lead-form-section {
+  background: linear-gradient(135deg, #141C32 0%, #1a1f35 100%);
+  border: 1px solid rgba(255,107,43,0.2);
+  border-radius: 12px;
+  padding: 3rem;
+  margin-bottom: 3rem;
+}
+
+.form-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.form-header h2 {
+  font-family: Georgia, serif;
+  color: #FF6B2B;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.form-subheader {
+  color: #8892A4;
+  font-size: 1rem;
+}
+
+.form-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.form-row.full {
+  grid-template-columns: 1fr;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  color: #FF6B2B;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.5px;
+}
+
+.form-group input,
+.form-group textarea {
+  background: #0A0F1E;
+  border: 1px solid rgba(255,107,43,0.2);
+  border-radius: 6px;
+  padding: 0.8rem 1rem;
+  color: #E8ECF4;
+  font-family: inherit;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #8892A4;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: rgba(255,107,43,0.5);
+  background: #141C32;
+  box-shadow: 0 0 10px rgba(255,107,43,0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.form-submit {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  justify-content: center;
+}
+
+.form-submit button {
+  padding: 1rem 2rem;
+  background: #FF6B2B;
+  color: #0A0F1E;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255,107,43,0.2);
+}
+
+.form-submit button:hover {
+  background: #FFB347;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(255,107,43,0.3);
+}
+
+.form-submit button:active {
+  transform: translateY(-1px);
+}
+
+.form-message {
+  text-align: center;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-top: 1.5rem;
+  font-size: 14px;
+  display: none;
+}
+
+.form-message.success {
+  background: rgba(34,197,94,0.1);
+  border: 1px solid rgba(34,197,94,0.3);
+  color: #22c55e;
+  display: block;
+}
+
+.form-message.error {
+  background: rgba(239,68,68,0.1);
+  border: 1px solid rgba(239,68,68,0.3);
+  color: #ef4444;
+  display: block;
+}
+
+.form-info {
+  background: rgba(255,107,43,0.08);
+  border-left: 4px solid #FF6B2B;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-top: 1.5rem;
+  font-size: 12px;
+  color: #8892A4;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .lead-form-section {
+    padding: 2rem 1.5rem;
+  }
+
+  .form-header h2 {
+    font-size: 1.6rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .form-submit {
+    flex-direction: column;
+  }
+
+  .form-submit button {
+    width: 100%;
+  }
+}
+
+.testimonials {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+}
+
+.testimonial {
+  background: #141C32;
+  border: 1px solid rgba(255,107,43,0.15);
+  border-radius: 12px;
+  padding: 2rem;
+  transition: all 0.3s ease;
+}
+
+.testimonial:hover {
+  border-color: rgba(255,107,43,0.4);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.stars {
+  color: #FF6B2B;
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+}
+
+.testimonial-text {
+  color: #C8D0DC;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  font-size: 14px;
+  font-style: italic;
+}
+
+.testimonial-author {
+  color: #FF6B2B;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.testimonial-role {
+  color: #8892A4;
+  font-size: 12px;
+}
+
+/* Founder Section */
+.founder-section {
+  background: linear-gradient(135deg, #141C32 0%, #1a1f35 100%);
+  border: 1px solid rgba(255,107,43,0.2);
+  border-radius: 12px;
+  padding: 3rem;
+  margin-bottom: 3rem;
+}
+
+.founder-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.founder-header h2 {
+  font-family: Georgia, serif;
+  color: #FF6B2B;
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.founder-tagline {
+  color: #8892A4;
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+.founder-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.founder-photo-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.founder-photo-placeholder {
+  background: linear-gradient(135deg, #0A0F1E 0%, #1a1f35 100%);
+  border: 2px solid rgba(255,107,43,0.3);
+  border-radius: 12px;
+  aspect-ratio: 3/4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 2rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.founder-photo-placeholder::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,107,43,0.1) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.founder-photo-placeholder.with-image {
+  padding: 0;
+  border: 2px solid rgba(255,107,43,0.5);
+}
+
+.founder-photo-placeholder.with-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.photo-icon {
+  font-size: 3.5rem;
+  color: rgba(255,107,43,0.3);
+}
+
+.photo-text {
+  color: #8892A4;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.photo-text strong {
+  color: #FF6B2B;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.photo-upload-hint {
+  background: rgba(255,107,43,0.08);
+  border: 1px solid rgba(255,107,43,0.2);
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+}
+
+.photo-upload-hint p {
+  color: #8892A4;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.file-input-label {
+  display: inline-block;
+  margin-top: 0.8rem;
+  padding: 0.6rem 1.2rem;
+  background: rgba(255,107,43,0.15);
+  border: 1px solid rgba(255,107,43,0.3);
+  border-radius: 6px;
+  color: #FF6B2B;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.file-input-label:hover {
+  background: rgba(255,107,43,0.25);
+  border-color: rgba(255,107,43,0.5);
+}
+
+.photo-input {
+  display: none;
+}
+
+.founder-bio {
+  color: #C8D0DC;
+  line-height: 1.9;
+}
+
+.founder-bio h3 {
+  color: #FF6B2B;
+  margin-top: 1.5rem;
+  margin-bottom: 0.8rem;
+  font-family: Georgia, serif;
+}
+
+.founder-bio p {
+  margin-bottom: 1rem;
+  font-size: 14px;
+}
+
+.credentials {
+  background: #0A0F1E;
+  padding: 2rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255,107,43,0.15);
+  margin-top: 1.5rem;
+}
+
+.credentials h3 {
+  color: #FF6B2B;
+  margin-bottom: 1.5rem;
+  font-family: Georgia, serif;
+  margin-top: 0;
+}
+
+.credential-item {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255,107,43,0.1);
+}
+
+.credential-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.credential-icon {
+  color: #FF6B2B;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+}
+
+.credential-text h4 {
+  color: #FF6B2B;
+  font-size: 13px;
+  margin-bottom: 0.3rem;
+  font-family: Georgia, serif;
+}
+
+.credential-text p {
+  color: #8892A4;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* Benefits Section */
+.benefits {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.benefit-box {
+  background: #141C32;
+  border: 1px solid rgba(255,107,43,0.1);
+  padding: 2rem;
+  text-align: center;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.benefit-box:hover {
+  border-color: rgba(255,107,43,0.3);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  transform: translateY(-4px);
+}
+
+.benefit-number {
+  font-size: 2.5rem;
+  font-family: Georgia, serif;
+  color: #FF6B2B;
+  margin-bottom: 0.5rem;
+}
+
+.benefit-text {
+  color: #E8ECF4;
+  font-size: 14px;
+}
+
+/* CTA Section */
+.cta-section {
+  background: #141C32;
+  border: 1px solid rgba(255,107,43,0.2);
+  padding: 4rem 2rem;
+  text-align: center;
+  border-radius: 12px;
+  margin: 3rem 0;
+}
+
+.cta-section h2 {
+  font-size: 2rem;
+  font-family: Georgia, serif;
+  color: #FF6B2B;
+  margin-bottom: 1rem;
+}
+
+.cta-section p {
+  color: #8892A4;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+/* Footer */
+footer {
+  background: #0A0F1E;
+  border-top: 1px solid rgba(255,107,43,0.15);
+  padding: 3rem 2rem;
+  text-align: center;
+  color: #8892A4;
+}
+
+.footer-content {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.footer-section h4 {
+  color: #FF6B2B;
+  margin-bottom: 1rem;
+  font-size: 14px;
+  font-family: Georgia, serif;
+  letter-spacing: 1px;
+}
+
+.footer-section a {
+  display: block;
+  color: #8892A4;
+  text-decoration: none;
+  font-size: 13px;
+  margin-bottom: 0.5rem;
+  transition: color 0.3s;
+}
+
+.footer-section a:hover {
+  color: #FF6B2B;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,107,43,0.1);
+  padding-top: 2rem;
+  font-size: 12px;
+}
+
+/* Tablet Responsiveness */
+@media (max-width: 1024px) {
+  section {
+    padding: 3rem 1.5rem;
+  }
+
+  .founder-content {
+    gap: 2rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+  header {
+    padding: 0.8rem 1rem;
+  }
+
+  nav {
+    width: 100%;
+  }
+
+  .logo-svg {
+    height: 40px;
+  }
+
+  nav ul {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 60px;
+    right: 1rem;
+    left: 1rem;
+    background: #141C32;
+    border: 1px solid rgba(255,107,43,0.2);
+    border-radius: 8px;
+    gap: 0;
+    padding: 1rem 0;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    animation: slideDown 0.3s ease;
+  }
+
+  @keyframes slideDown {
+    from {
+      opacity: 0;
+      transform: translateY(-10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  nav ul.active {
+    display: flex;
+  }
+
+  nav li {
+    border-bottom: 1px solid rgba(255,107,43,0.1);
+    padding: 0.5rem 1rem;
+  }
+
+  nav li:last-child {
+    border-bottom: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .dropdown-menu {
+    position: static;
+    display: none;
+    border: none;
+    background: #0A0F1E;
+    box-shadow: none;
+    min-width: auto;
+  }
+
+  .dropdown.active .dropdown-menu {
+    display: block;
+  }
+
+  .dropdown-menu a {
+    padding-left: 2rem;
+    background: rgba(255,107,43,0.05);
+  }
+
+  .hero {
+    padding: 3rem 1rem;
+    min-height: auto;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  section {
+    padding: 2rem 1rem;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-detail {
+    padding: 2rem 1.5rem;
+  }
+
+  .cta-button {
+    display: block;
+    width: 100%;
+    margin: 0.5rem 0;
+  }
+
+  .founder-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .founder-photo-section {
+    order: -1;
+  }
+
+  .founder-section {
+    padding: 2rem 1.5rem;
+  }
+
+  .credentials {
+    margin-top: 1rem;
+    padding: 1.5rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-section a {
+    display: inline;
+    margin: 0 0.5rem;
+  }
+
+  .benefit-box {
+    padding: 1.5rem 1rem;
+  }
+
+  .case-studies {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonials {
+    grid-template-columns: 1fr;
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .stat {
+    padding: 1rem;
+  }
+
+  .stat-value {
+    font-size: 2rem;
+  }
+
+  .stat-label {
+    font-size: 11px;
+  }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 480px) {
+  header {
+    padding: 0.6rem 0.8rem;
+  }
+
+  .logo-svg {
+    height: 35px;
+  }
+
+  nav ul {
+    top: 50px;
+    right: 0.5rem;
+    left: 0.5rem;
+  }
+
+  .hero {
+    padding: 2rem 1rem;
+  }
+
+  .hero h1 {
+    font-size: 1.5rem;
+    margin-bottom: 0.8rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .tagline {
+    font-size: 11px;
+    margin-bottom: 1.5rem;
+  }
+
+  .section-title {
+    font-size: 1.4rem;
+  }
+
+  .section-subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+  }
+
+  section {
+    padding: 1.5rem 1rem;
+  }
+
+  .cta-button {
+    padding: 0.8rem 1.5rem;
+    font-size: 12px;
+    margin: 0.3rem 0;
+  }
+
+  .service-card {
+    padding: 1.5rem;
+  }
+
+  .service-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .service-detail {
+    padding: 1.5rem 1rem;
+  }
+
+  .service-detail h3 {
+    font-size: 1.4rem;
+  }
+
+  .service-detail h4 {
+    font-size: 1rem;
+  }
+
+  .founder-photo-placeholder {
+    aspect-ratio: 1/1;
+  }
+
+  .photo-icon {
+    font-size: 2.5rem;
+  }
+
+  .photo-text {
+    font-size: 12px;
+  }
+
+  .file-input-label {
+    padding: 0.5rem 1rem;
+    font-size: 11px;
+  }
+
+  .credentials {
+    padding: 1rem;
+  }
+
+  .credential-item {
+    gap: 0.8rem;
+    margin-bottom: 1rem;
+    padding-bottom: 1rem;
+  }
+
+  .credential-icon {
+    font-size: 1.2rem;
+  }
+
+  .credential-text h4 {
+    font-size: 12px;
+  }
+
+  .credential-text p {
+    font-size: 11px;
+  }
+
+  .case-study {
+    padding: 1.5rem;
+  }
+
+  .case-study h3 {
+    font-size: 1.1rem;
+  }
+
+  .testimonial {
+    padding: 1.5rem;
+  }
+
+  .testimonial-text {
+    font-size: 13px;
+  }
+
+  .stat-value {
+    font-size: 1.6rem;
+  }
+
+  .benefit-box {
+    padding: 1rem;
+  }
+
+  .benefit-number {
+    font-size: 2rem;
+  }
+
+  .cta-section {
+    padding: 2rem 1rem;
+  }
+
+  .cta-section h2 {
+    font-size: 1.5rem;
+  }
+
+  .cta-section p {
+    font-size: 0.95rem;
+  }
+
+  footer {
+    padding: 2rem 1rem;
+  }
+
+  .footer-section h4 {
+    font-size: 12px;
+  }
+
+  .footer-section a {
+    font-size: 12px;
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+
+  .footer-bottom {
+    font-size: 11px;
+  }
+}
+
+/* Extra Small Devices */
+@media (max-width: 360px) {
+  .logo-svg {
+    height: 30px;
+  }
+
+  .hero h1 {
+    font-size: 1.3rem;
+  }
+
+  .section-title {
+    font-size: 1.2rem;
+  }
+
+  .service-icon {
+    font-size: 2rem;
+  }
+
+  .stat {
+    padding: 0.8rem;
+  }
+
+  .stat-value {
+    font-size: 1.4rem;
+  }
+
+  nav ul {
+    right: 0;
+    left: 0;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- Header & Navigation -->
+<header>
+<nav>
+<div class="logo-container">
+<svg class="logo-svg" viewBox="0 0 280 70" xmlns="http://www.w3.org/2000/svg">
+<g transform="translate(8, 8)">
+<path d="M4 50 L4 10 L22 35 L40 10 L40 50" stroke="#FF6B2B" stroke-width="5" fill="none" stroke-linecap="square" stroke-linejoin="miter"/>
+<rect x="44" y="8" width="5" height="5" fill="#FF6B2B" opacity="1"/>
+<rect x="50" y="8" width="3" height="3" fill="#FF6B2B" opacity="0.7"/>
+<rect x="54" y="8" width="2" height="2" fill="#FF6B2B" opacity="0.4"/>
+<rect x="44" y="14" width="3" height="3" fill="#FF6B2B" opacity="0.6"/>
+<rect x="44" y="18" width="2" height="2" fill="#FF6B2B" opacity="0.3"/>
+</g>
+<text x="72" y="38" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#FFFFFF" letter-spacing="3" font-style="italic">MORPHIX</text>
+<line x1="72" y1="44" x2="246" y2="44" stroke="#FF6B2B" stroke-width="1.5"/>
+<text x="72" y="58" font-family="'Courier New', monospace" font-size="11" font-weight="400" fill="#C4873A" letter-spacing="8">DIGITAL</text>
+<polygon points="252,42 258,38 258,46" fill="#FF6B2B"/>
+</svg>
+</div>
+<div class="hamburger" id="hamburger">
+<span></span>
+<span></span>
+<span></span>
+</div>
+<ul id="navMenu">
+<li><a href="#home">Home</a></li>
+<li class="dropdown">
+<a href="#services" class="dropdown-toggle">Services</a>
+<div class="dropdown-menu">
+<a href="#" onclick="showService('seo')">SEO Strategy</a>
+<a href="#" onclick="showService('smm')">Social & Paid Ads</a>
+<a href="#" onclick="showService('email')">Email Marketing</a>
+<a href="#" onclick="showService('content')">Content Marketing</a>
+</div>
+</li>
+<li><a href="#work">Work</a></li>
+<li><a href="#founder">Founder</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+<div class="hero-content">
+<div class="tagline">Digital Marketing Solutions</div>
+<h1>Transform. Grow. Dominate.</h1>
+<p class="hero-subtitle">Morphix Digital is your partner in building brands that capture markets and create loyalty. We combine strategic thinking with cutting-edge execution to deliver measurable results.</p>
+<div>
+<button class="cta-button" onclick="alert('Let\'s connect! Schedule a consultation at hello@morphixdigital.com')">Get Started</button>
+<button class="cta-button secondary" onclick="alert('View our portfolio and case studies')">View Our Work</button>
+</div>
+</div>
+</section>
+
+<!-- Services Section -->
+<section id="services">
+<div id="servicesOverview" class="services-grid">
+<h2 class="section-title" style="grid-column: 1 / -1;">Our Services</h2>
+<p class="section-subtitle" style="grid-column: 1 / -1;">Comprehensive digital solutions designed to drive growth</p>
+<div class="service-card" onclick="showService('seo')">
+<span class="service-icon">🔍</span>
+<h3>SEO Strategy</h3>
+<p>Technical SEO, content optimization, and organic growth strategies that rank you above competitors.</p>
+</div>
+<div class="service-card" onclick="showService('smm')">
+<span class="service-icon">📱</span>
+<h3>Social & Paid Ads</h3>
+<p>Strategic paid campaigns and organic social management across all major platforms.</p>
+</div>
+<div class="service-card" onclick="showService('email')">
+<span class="service-icon">📧</span>
+<h3>Email Marketing</h3>
+<p>Segmented campaigns and automation that nurture leads and maximize customer lifetime value.</p>
+</div>
+<div class="service-card" onclick="showService('content')">
+<span class="service-icon">✍️</span>
+<h3>Content Marketing</h3>
+<p>SEO-optimized content that attracts, engages, and converts across all channels.</p>
+</div>
+</div>
+
+<!-- SEO Service Detail -->
+<div id="seo" class="hidden-section">
+<div class="service-detail">
+<h3>SEO Strategy & Technical Optimization</h3>
+<p>In today's digital landscape, appearing on the first page of Google isn't a luxury—it's essential. Our comprehensive SEO approach combines technical excellence with strategic content optimization to drive sustainable organic growth.</p>
+<h4>What We Deliver</h4>
+<ul>
+<li><strong>Technical SEO Audit & Implementation</strong> - Complete site health analysis, structured data optimization, Core Web Vitals improvement, and crawlability fixes</li>
+<li><strong>On-Page Optimization</strong> - Keyword research, title/meta optimization, header structure, and content alignment with search intent</li>
+<li><strong>Backlink Strategy</strong> - Authority building through quality link acquisition and competitor analysis</li>
+<li><strong>Local SEO</strong> - Google Business Profile optimization, local citations, and geo-targeted content for physical locations</li>
+<li><strong>Conversion Rate Optimization</strong> - Optimizing landing pages to turn organic traffic into customers</li>
+<li><strong>Ongoing Monitoring & Reporting</strong> - Monthly performance tracking, algorithm update adaptation, and continuous optimization</li>
+</ul>
+<h4>Why Choose Our SEO Approach</h4>
+<p>We don't chase trends or promise overnight rankings. Our strategies are built on white-hat techniques that align with Google's guidelines, data-driven decisions based on comprehensive analytics, focus on user experience and search intent, and long-term sustainable growth over quick wins.</p>
+<p><strong style="color: #FF6B2B;">Result:</strong> Increased organic traffic, higher search rankings, and qualified leads from users actively searching for your solutions.</p>
+</div>
+<button class="cta-button" onclick="showService('')">← Back to Services</button>
+</div>
+
+<!-- SMM Service Detail -->
+<div id="smm" class="hidden-section">
+<div class="service-detail">
+<h3>Social Media Marketing & Paid Advertising</h3>
+<p>Social platforms aren't just about posting content—they're about building communities, driving engagement, and converting followers into loyal customers. We combine organic social strategy with data-driven paid campaigns for maximum impact.</p>
+<h4>Social Media Management</h4>
+<ul>
+<li><strong>Content Strategy & Creation</strong> - Tailored content calendars for Instagram, Facebook, LinkedIn, and emerging platforms</li>
+<li><strong>Community Management</strong> - Engagement, customer support, and community building</li>
+<li><strong>Influencer Partnerships</strong> - Strategic collaborations to expand reach and build credibility</li>
+<li><strong>Brand Voice Development</strong> - Consistent messaging that resonates with your target audience</li>
+</ul>
+<h4>Paid Advertising Campaigns</h4>
+<ul>
+<li><strong>Facebook & Instagram Ads</strong> - Audience targeting, creative optimization, and conversion tracking</li>
+<li><strong>Google Ads (Search & Display)</strong> - Performance marketing with transparent ROAS tracking</li>
+<li><strong>LinkedIn Ads</strong> - B2B lead generation and brand awareness campaigns</li>
+<li><strong>Retargeting Campaigns</strong> - Converting warm leads who've already shown interest</li>
+<li><strong>Campaign Analysis & Optimization</strong> - Continuous A/B testing and budget allocation</li>
+</ul>
+<p><strong style="color: #FF6B2B;">Result:</strong> Increased brand awareness, engaged communities, and qualified leads from paid and organic social channels.</p>
+</div>
+<button class="cta-button" onclick="showService('')">← Back to Services</button>
+</div>
+
+<!-- Email Marketing Service Detail -->
+<div id="email" class="hidden-section">
+<div class="service-detail">
+<h3>Email Marketing & Automation</h3>
+<p>Email remains one of the highest-ROI marketing channels. We build automated sequences that nurture leads, re-engage customers, and drive repeat sales—all while building deeper relationships with your audience.</p>
+<h4>What We Build</h4>
+<ul>
+<li><strong>Email Strategy & List Building</strong> - Segmentation strategy, opt-in optimization, and list growth tactics</li>
+<li><strong>Automated Sequences</strong> - Welcome series, lead nurturing funnels, cart abandonment, and re-engagement campaigns</li>
+<li><strong>Email Design & Copywriting</strong> - Mobile-optimized templates with compelling copy that converts</li>
+<li><strong>Personalization & Dynamic Content</strong> - Tailored messages based on user behavior and preferences</li>
+<li><strong>A/B Testing</strong> - Subject lines, send times, content variations for continuous improvement</li>
+<li><strong>Analytics & Reporting</strong> - Open rates, click rates, conversions, and ROI tracking</li>
+</ul>
+<h4>Campaign Types We Execute</h4>
+<ul>
+<li>Newsletter campaigns that drive traffic and engagement</li>
+<li>Promotional campaigns for launches, sales, and seasonal offers</li>
+<li>Educational sequences that position you as an authority</li>
+<li>Behavioral triggers that respond to user actions in real-time</li>
+</ul>
+<p><strong style="color: #FF6B2B;">Result:</strong> Higher customer lifetime value, increased repeat purchases, and a loyal email audience that generates consistent revenue.</p>
+</div>
+<button class="cta-button" onclick="showService('')">← Back to Services</button>
+</div>
+
+<!-- Content Marketing Service Detail -->
+<div id="content" class="hidden-section">
+<div class="service-detail">
+<h3>Content Marketing Strategy</h3>
+<p>Content is how you attract, educate, and convert your ideal customers. We create strategic content across blogs, videos, infographics, and whitepapers that positions your brand as a thought leader while driving organic traffic and leads.</p>
+<h4>Content Types We Create</h4>
+<ul>
+<li><strong>Blog Posts & Articles</strong> - SEO-optimized, research-backed content that ranks and converts</li>
+<li><strong>Video Content</strong> - Product demos, explainers, testimonials, and thought leadership videos</li>
+<li><strong>Whitepapers & Case Studies</strong> - In-depth resources that showcase expertise and results</li>
+<li><strong>Infographics & Visual Content</strong> - Data visualization that simplifies complex concepts</li>
+<li><strong>Email-Focused Content</strong> - Newsletters, educational series, and promotional content</li>
+<li><strong>Social Content</strong> - Platform-specific content optimized for engagement and shares</li>
+</ul>
+<h4>Our Process</h4>
+<ul>
+<li><strong>Audience Research</strong> - Understanding your customer's pain points, questions, and search behavior</li>
+<li><strong>Content Strategy Development</strong> - Topic planning, content calendar, and distribution strategy</li>
+<li><strong>SEO Optimization</strong> - Keyword research, on-page optimization, and technical SEO</li>
+<li><strong>Quality Creation</strong> - Original, well-researched content written by expert writers</li>
+<li><strong>Distribution & Promotion</strong> - Multi-channel amplification for maximum reach</li>
+<li><strong>Performance Analysis</strong> - Traffic, engagement, lead generation, and ROI tracking</li>
+</ul>
+<p><strong style="color: #FF6B2B;">Result:</strong> Consistent organic traffic, improved brand authority, increased lead generation, and a compounding asset base of high-ranking content.</p>
+</div>
+<button class="cta-button" onclick="showService('')">← Back to Services</button>
+</div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats">
+<div class="stat">
+<div class="stat-value">150+</div>
+<div class="stat-label">Brands Transformed</div>
+</div>
+<div class="stat">
+<div class="stat-value">3.5x</div>
+<div class="stat-label">Avg ROI Growth</div>
+</div>
+<div class="stat">
+<div class="stat-value">2.1M+</div>
+<div class="stat-label">Leads Generated</div>
+</div>
+<div class="stat">
+<div class="stat-value">4.9/5</div>
+<div class="stat-label">Client Rating</div>
+</div>
+</section>
+
+<!-- Case Studies Section -->
+<section id="work">
+<h2 class="section-title">Case Studies</h2>
+<p class="section-subtitle">Real results from real partnerships</p>
+<div class="case-studies">
+<div class="case-study">
+<h3>E-commerce Explosive Growth</h3>
+<div class="client">Fashion Retailer • Nepal</div>
+<p><strong>Challenge:</strong> Limited online presence competing in saturated market. <strong>Solution:</strong> Integrated PPC + SEO + Social strategy. <strong>Result:</strong> 280% revenue increase in 6 months, 150% traffic growth.</p>
+</div>
+<div class="case-study">
+<h3>SaaS Market Entry</h3>
+<div class="client">B2B Software Company • Asia</div>
+<p><strong>Challenge:</strong> New product with zero brand awareness. <strong>Solution:</strong> Content marketing, thought leadership, strategic partnerships. <strong>Result:</strong> 40+ qualified leads/month, established industry authority.</p>
+</div>
+<div class="case-study">
+<h3>Local Business Scale</h3>
+<div class="client">Premium Services • Nepal</div>
+<p><strong>Challenge:</strong> Needed to scale without proportional cost increases. <strong>Solution:</strong> Email automation, referral program, local SEO. <strong>Result:</strong> 5x revenue with same marketing budget.</p>
+</div>
+</div>
+</section>
+
+<!-- Founder Section -->
+<section id="founder">
+<div class="founder-section">
+<div class="founder-header">
+<h2>Meet the Founder</h2>
+<p class="founder-tagline">Prabin Neupane - Founder & Lead Strategist</p>
+</div>
+
+<div class="founder-content">
+<div class="founder-photo-section">
+<div class="founder-photo-placeholder" id="photoPlaceholder">
+<div class="photo-icon">📸</div>
+<div class="photo-text">
+<strong>Prabin Neupane</strong>
+<span>Professional Photo</span>
+</div>
+</div>
+<div class="photo-upload-hint">
+<p>Click below to upload your professional photograph</p>
+<label class="file-input-label">
+Upload Photo
+<input type="file" class="photo-input" id="photoInput" accept="image/*">
+</label>
+</div>
+</div>
+
+<div class="founder-bio">
+<p><strong style="color: #FF6B2B; font-size: 1.1rem;">Hi, I'm Prabin Neupane, founder of Morphix Digital.</strong></p>
+
+<p>With a <strong>Bachelor of Science in Human Biology</strong> and <strong>Master of Business Studies (MBS) in Marketing</strong>, I combine scientific thinking with strategic marketing expertise. This unique foundation drives my data-driven approach to digital growth.</p>
+
+<p>For 4+ years, I worked in pharmaceutical sales and marketing, learning how businesses build strategies, achieve targets, and compete in demanding markets. This experience taught me that great marketing is about understanding people and markets—skills I now apply to digital transformation.</p>
+
+<p>As <strong>SEO Leader & Digital Marketing Specialist at Jasper IT Solution</strong>, I managed 60+ client projects across the USA and Australia, specializing in SEO, content strategy, paid advertising, and organic growth. I also created <strong>"Human Biology,"</strong> an educational platform that grew from zero to thousands of engaged learners.</p>
+
+<p><strong style="color: #FF6B2B;">Why Morphix Digital?</strong> I realized Nepal's incredible businesses were missing international-level digital strategy. So I founded Morphix Digital to bridge that gap—bringing world-class digital marketing and proven results to local businesses. Our mission is simple: <strong>help businesses grow sustainably through transparent, data-driven digital marketing.</strong></p>
+
+<div class="credentials">
+<h3>Credentials</h3>
+<div class="credential-item">
+<div class="credential-icon">🎓</div>
+<div class="credential-text">
+<h4>Master's Degree</h4>
+<p>Master of Business Studies (MBS) with Major in Marketing</p>
+</div>
+</div>
+<div class="credential-item">
+<div class="credential-icon">📚</div>
+<div class="credential-text">
+<h4>Bachelor's Degree</h4>
+<p>Bachelor of Science in Human Biology, Kathmandu University (2018)</p>
+</div>
+</div>
+<div class="credential-item">
+<div class="credential-icon">📜</div>
+<div class="credential-text">
+<h4>Google Certification</h4>
+<p>Foundations of Digital Marketing and E-commerce (Coursera)</p>
+</div>
+</div>
+<div class="credential-item">
+<div class="credential-icon">💼</div>
+<div class="credential-text">
+<h4>Experience</h4>
+<p>4+ years pharmaceutical sales | 60+ client projects | Digital agency leadership</p>
+</div>
+</div>
+<div class="credential-item">
+<div class="credential-icon">🚀</div>
+<div class="credential-text">
+<h4>Expertise</h4>
+<p>SEO | Content Marketing | Social Media | Paid Ads | Email Marketing | Growth Strategy</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Benefits Section -->
+<section class="benefits">
+<h2 class="section-title" style="grid-column: 1 / -1;">Why Choose Morphix</h2>
+<div style="grid-column: 1 / -1; color: #8892A4; text-align: center; margin-bottom: 2rem;">Bold, expert, and obsessed with your results.</div>
+<div class="benefit-box">
+<div class="benefit-number">📈</div>
+<div class="benefit-text">Results-focused with transparent reporting</div>
+</div>
+<div class="benefit-box">
+<div class="benefit-number">🚀</div>
+<div class="benefit-text">Cutting-edge tools and proprietary strategies</div>
+</div>
+<div class="benefit-box">
+<div class="benefit-number">👥</div>
+<div class="benefit-text">Dedicated team that becomes your extension</div>
+</div>
+<div class="benefit-box">
+<div class="benefit-number">💡</div>
+<div class="benefit-text">Strategic thinking backed by data and creativity</div>
+</div>
+<div class="benefit-box">
+<div class="benefit-number">⏱️</div>
+<div class="benefit-text">Fast execution without sacrificing quality</div>
+</div>
+<div class="benefit-box">
+<div class="benefit-number">🏆</div>
+<div class="benefit-text">Award-winning work across industries</div>
+</div>
+</section>
+
+<!-- Lead Capture Form Section -->
+<section id="lead-form">
+<div class="lead-form-section">
+<div class="form-header">
+<h2>Get Your Free Digital Marketing Audit</h2>
+<p class="form-subheader">Discover how we can transform your brand's online presence</p>
+</div>
+
+<div class="form-container">
+<form id="leadForm" onsubmit="handleFormSubmit(event)">
+<div class="form-row">
+<div class="form-group">
+<label for="firstName">First Name *</label>
+<input type="text" id="firstName" name="firstName" placeholder="Your first name" required>
+</div>
+<div class="form-group">
+<label for="lastName">Last Name *</label>
+<input type="text" id="lastName" name="lastName" placeholder="Your last name" required>
+</div>
+</div>
+
+<div class="form-row">
+<div class="form-group">
+<label for="email">Email Address *</label>
+<input type="email" id="email" name="email" placeholder="your@email.com" required>
+</div>
+<div class="form-group">
+<label for="phone">Phone Number</label>
+<input type="tel" id="phone" name="phone" placeholder="+977 9XXXXXXXXX">
+</div>
+</div>
+
+<div class="form-row full">
+<div class="form-group">
+<label for="company">Company Name *</label>
+<input type="text" id="company" name="company" placeholder="Your company name" required>
+</div>
+</div>
+
+<div class="form-row full">
+<div class="form-group">
+<label for="service">What services are you interested in? *</label>
+<select id="service" name="service" required style="background: #0A0F1E; border: 1px solid rgba(255,107,43,0.2); border-radius: 6px; padding: 0.8rem 1rem; color: #E8ECF4; font-family: inherit; font-size: 14px; cursor: pointer; transition: all 0.3s ease;">
+<option value="" style="color: #8892A4;">Select a service...</option>
+<option value="SEO" style="color: #E8ECF4;">SEO Strategy</option>
+<option value="Social & Paid Ads" style="color: #E8ECF4;">Social Media & Paid Ads</option>
+<option value="Email Marketing" style="color: #E8ECF4;">Email Marketing</option>
+<option value="Content Marketing" style="color: #E8ECF4;">Content Marketing</option>
+<option value="All Services" style="color: #E8ECF4;">All Services</option>
+</select>
+</div>
+</div>
+
+<div class="form-row full">
+<div class="form-group">
+<label for="message">Tell us about your business goals (optional)</label>
+<textarea id="message" name="message" placeholder="What are your main challenges? What would success look like?"></textarea>
+</div>
+</div>
+
+<div class="form-submit">
+<button type="submit">Get Free Audit</button>
+<button type="reset" class="cta-button secondary" style="background: transparent; border: 2px solid #8892A4; color: #8892A4;">Clear Form</button>
+</div>
+
+<div id="formMessage" class="form-message"></div>
+
+<div class="form-info">
+✓ We respect your privacy. We'll only use your information to provide your free audit and valuable insights.<br>
+✓ Response within 24 hours on business days.<br>
+✓ No spam, no pressure - just strategic advice.
+</div>
+</form>
+</div>
+</div>
+</section>
+
+<!-- Testimonials Section -->
+<section id="testimonials">
+<h2 class="section-title">Client Testimonials</h2>
+<p class="section-subtitle">Hear from brands we've transformed</p>
+<div class="testimonials">
+<div class="testimonial">
+<div class="stars">★★★★★</div>
+<div class="testimonial-text">"Morphix took our digital presence from non-existent to industry-leading in under a year. They don't just execute—they strategize with you."</div>
+<div class="testimonial-author">Priya Sharma</div>
+<div class="testimonial-role">CEO, Digital Ventures</div>
+</div>
+<div class="testimonial">
+<div class="stars">★★★★★</div>
+<div class="testimonial-text">"The ROI was immediate. We expected incremental growth, but their integrated strategy delivered explosive results. They're now our agency of record."</div>
+<div class="testimonial-author">Raj Patel</div>
+<div class="testimonial-role">Marketing Director, TechStart Nepal</div>
+</div>
+<div class="testimonial">
+<div class="stars">★★★★★</div>
+<div class="testimonial-text">"Professional, responsive, and genuinely invested in our success. They ask tough questions and deliver tougher results. Highly recommended."</div>
+<div class="testimonial-author">Aisha Khan</div>
+<div class="testimonial-role">Founder, Luxury Goods</div>
+</div>
+</div>
+</section>
+
+<!-- CTA Section -->
+<section class="cta-section">
+<h2>Ready to Transform Your Brand?</h2>
+<p>Let's talk strategy. Book a free consultation with our team.</p>
+<button class="cta-button" onclick="alert('Schedule a consultation: hello@morphixdigital.com')">Schedule Consultation</button>
+</section>
+
+<!-- Footer -->
+<footer id="contact">
+<div class="footer-content">
+<div class="footer-grid">
+<div class="footer-section">
+<h4>Services</h4>
+<a href="#" onclick="showService('seo')">SEO Strategy</a>
+<a href="#" onclick="showService('smm')">Social & Paid Ads</a>
+<a href="#" onclick="showService('email')">Email Marketing</a>
+<a href="#" onclick="showService('content')">Content Marketing</a>
+</div>
+<div class="footer-section">
+<h4>Company</h4>
+<a href="#founder">About Founder</a>
+<a href="#work">Case Studies</a>
+<a href="#">Blog</a>
+<a href="#">Careers</a>
+</div>
+<div class="footer-section">
+<h4>Connect</h4>
+<a href="mailto:hello@morphixdigital.com">hello@morphixdigital.com</a>
+<a href="tel:+97715550001">+977-1-5555-0001</a>
+<a href="#">Lalitpur, Nepal</a>
+<a href="#">Schedule Call</a>
+</div>
+<div class="footer-section">
+<h4>Follow</h4>
+<a href="#">Instagram</a>
+<a href="#">LinkedIn</a>
+<a href="#">Facebook</a>
+<a href="#">Twitter</a>
+</div>
+</div>
+<div class="footer-bottom">
+© 2026 Morphix Digital. All rights reserved. | Privacy Policy | Terms of Service
+</div>
+</div>
+</footer>
+
+<script>
+const hamburger = document.getElementById('hamburger');
+const navMenu = document.getElementById('navMenu');
+const photoInput = document.getElementById('photoInput');
+const photoPlaceholder = document.getElementById('photoPlaceholder');
+
+// Hamburger menu toggle
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  navMenu.classList.toggle('active');
+});
+
+// Close menu when clicking on a link
+document.querySelectorAll('nav a').forEach(link => {
+  link.addEventListener('click', () => {
+    hamburger.classList.remove('active');
+    navMenu.classList.remove('active');
+  });
+});
+
+// Photo upload functionality
+photoInput.addEventListener('change', (e) => {
+  const file = e.target.files[0];
+  if (file) {
+    const reader = new FileReader();
+    reader.onload = (event) => {
+      photoPlaceholder.classList.add('with-image');
+      photoPlaceholder.innerHTML = `<img src="${event.target.result}" alt="Prabin Neupane - Founder">`;
+    };
+    reader.readAsDataURL(file);
+  }
+});
+
+// Show service detail
+function showService(serviceId) {
+  document.getElementById('servicesOverview').style.display = serviceId === '' ? 'grid' : 'none';
+  document.getElementById('seo').classList.remove('active');
+  document.getElementById('smm').classList.remove('active');
+  document.getElementById('email').classList.remove('active');
+  document.getElementById('content').classList.remove('active');
+  
+  if (serviceId !== '') {
+    document.getElementById(serviceId).classList.add('active');
+    window.scrollTo({ top: document.getElementById(serviceId).offsetTop - 80, behavior: 'smooth' });
+  } else {
+    window.scrollTo({ top: document.getElementById('services').offsetTop - 80, behavior: 'smooth' });
+  }
+}
+
+// Handle lead form submission
+function handleFormSubmit(event) {
+  event.preventDefault();
+  
+  const firstName = document.getElementById('firstName').value;
+  const lastName = document.getElementById('lastName').value;
+  const email = document.getElementById('email').value;
+  const phone = document.getElementById('phone').value;
+  const company = document.getElementById('company').value;
+  const service = document.getElementById('service').value;
+  const message = document.getElementById('message').value;
+  
+  const formMessage = document.getElementById('formMessage');
+  
+  // Validate email
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!emailPattern.test(email)) {
+    formMessage.textContent = 'Please enter a valid email address.';
+    formMessage.className = 'form-message error';
+    return;
+  }
+  
+  // Create lead data object
+  const leadData = {
+    firstName: firstName,
+    lastName: lastName,
+    email: email,
+    phone: phone,
+    company: company,
+    service: service,
+    message: message,
+    timestamp: new Date().toLocaleString(),
+    source: 'Morphix Digital Website'
+  };
+  
+  // Store data in localStorage
+  const existingLeads = JSON.parse(localStorage.getItem('morphixLeads')) || [];
+  existingLeads.push(leadData);
+  localStorage.setItem('morphixLeads', JSON.stringify(existingLeads));
+  
+  // Show success message
+  formMessage.textContent = '✓ Thank you! Your audit request has been received. We\'ll contact you within 24 hours.';
+  formMessage.className = 'form-message success';
+  
+  // Reset form
+  document.getElementById('leadForm').reset();
+  
+  // Clear message after 5 seconds
+  setTimeout(() => {
+    formMessage.className = 'form-message';
+  }, 5000);
+  
+  // Scroll to confirmation message
+  formMessage.scrollIntoView({ behavior: 'smooth' });
+}
+
+// Dropdown menu functionality for mobile
+document.querySelectorAll('.dropdown').forEach(dropdown => {
+  dropdown.addEventListener('click', (e) => {
+    if (window.innerWidth <= 768) {
+      e.preventDefault();
+      dropdown.classList.toggle('active');
+    }
+  });
+});
+
+// Close dropdown when clicking outside
+document.addEventListener('click', (e) => {
+  if (!e.target.closest('.dropdown')) {
+    document.querySelectorAll('.dropdown').forEach(dropdown => {
+      dropdown.classList.remove('active');
+    });
+  }
+});
+</script>
+
+</body>
+</html>
