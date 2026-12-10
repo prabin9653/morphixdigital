@@ -419,4 +419,10 @@ a.card.cert .more{padding-top:16px}
 .form-error p{color:var(--muted);margin:6px 0 14px;font-size:.92rem}
 .form-error .btn{padding:10px 18px}
 button[disabled]{opacity:.7;cursor:progress}
+
 .hero h1{font-size:clamp(2.1rem,4.4vw,3.3rem)}
+.for-line{display:inline-block;margin:16px 0 0;padding:6px 12px;border-radius:999px;background:color-mix(in srgb,var(--mint) 14%,transparent);color:var(--text);font-size:.88rem}
+.for-line[hidden],[data-name-wrap][hidden],[data-biz-wrap][hidden]{display:none}
+.chips .chip{font-size:.95rem;padding:9px 14px}
+.faq summary{font-size:1rem}
+.faq{max-width:none}

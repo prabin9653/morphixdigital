@@ -29,6 +29,17 @@
   var y = document.querySelector('[data-year]');
   if (y) y.textContent = new Date().getFullYear();
 
+  // ---- Personalise landing pages from the email link: ?n=John&c=Austin&b=Acme%20Roofing ----
+  (function () {
+    var q = new URLSearchParams(location.search);
+    var n = (q.get('n') || '').trim().slice(0, 40), c = (q.get('c') || '').trim().slice(0, 40), b = (q.get('b') || '').trim().slice(0, 60);
+    function setAll(sel, v) { document.querySelectorAll(sel).forEach(function (e) { e.textContent = v; }); }
+    function show(sel) { document.querySelectorAll(sel).forEach(function (e) { e.hidden = false; }); }
+    if (c) { setAll('[data-city]', c); setAll('[data-city-s]', c); }
+    if (n) { setAll('[data-name]', n); show('[data-for]'); show('[data-name-wrap]'); }
+    if (n && b) { setAll('[data-biz]', b); show('[data-biz-wrap]'); }
+  })();
+
   // ---- Free audit form ----
   var form = document.getElementById('audit-form');
   if (!form) return;
