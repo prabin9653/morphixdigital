@@ -438,3 +438,62 @@ button[disabled]{opacity:.7;cursor:progress}
 .rev-card figcaption b{color:var(--text)}
 .rev-av{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--grad);color:#fff;font:700 .85rem var(--font-d)}
 .rev-note{color:var(--faint);font-size:.85rem;margin-top:16px}
+
+/* ===== Morphix Digital brand guidelines v1.0 ===== */
+:root{
+  --orange:#FF6B2B;--gold:#C4873A;--navy:#0A0F1E;--midnight:#141C32;--arctic:#E8ECF4;--steel:#8892A4;
+  --bg:#EEF1F7;--bg2:#FFFFFF;--surface:#FFFFFF;--surface-2:rgba(10,15,30,.045);
+  --line:rgba(10,15,30,.11);--line-2:rgba(10,15,30,.2);
+  --text:#0A0F1E;--muted:#3E4960;--faint:#667085;
+  --mint:#C94A0A;--cyan:#C94A0A;--violet:#8F5F1B;--ember:#B8741F;
+  --grad:linear-gradient(110deg,#FF6B2B,#C4873A);
+  --shadow:0 1px 2px rgba(10,15,30,.05),0 8px 24px rgba(10,15,30,.07);
+  --font-d:Georgia,'Times New Roman',serif;
+  --font-b:'DM Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --font-m:'Courier New',Courier,monospace;
+}
+:root[data-theme="dark"]{
+  --bg:#0A0F1E;--bg2:#0E1528;--surface:#141C32;--surface-2:rgba(232,236,244,.05);
+  --line:rgba(232,236,244,.09);--line-2:rgba(232,236,244,.17);
+  --text:#E8ECF4;--muted:#8892A4;--faint:#7A859A;
+  --mint:#FF6B2B;--cyan:#FF6B2B;--violet:#C4873A;--ember:#C4873A;
+  --shadow:none;
+}
+body{font-size:16px}
+h1,h2,h3,h4{font-family:var(--font-d);letter-spacing:-.005em}
+h1,h2{font-style:italic;font-weight:700}
+h3,h4{font-style:normal;font-weight:700}
+:root[data-theme="dark"] h1,:root[data-theme="dark"] h2,:root[data-theme="dark"] h3{color:#fff}
+.hero h1{font-size:clamp(2rem,4.1vw,3.05rem);line-height:1.12}
+.eyebrow,.pill,.card .more{font-family:var(--font-m)}
+.eyebrow{font-weight:700;letter-spacing:.2em;font-size:.76rem}
+.stat b,.kpi b,.case-card .nums b,.rev-score,.float-stat b{font-family:var(--font-d);font-style:normal}
+/* buttons: Ignite Orange CTAs */
+.btn-primary{background:var(--orange);color:var(--navy);box-shadow:0 6px 20px rgba(255,107,43,.28)}
+.btn-primary:hover{background:#FF8250}
+.btn-ghost:hover{border-color:var(--orange)}
+.btn-link,.case-card .go,.card .more{color:var(--cyan)}
+:focus-visible{outline-color:var(--orange)}
+/* logo system (never stretched, no effects, min width 120px) */
+.brand{gap:12px;min-width:120px}
+.logo-m{width:38px;height:auto;flex:none;display:block}
+.logo-word{display:flex;flex-direction:column;gap:3px;min-width:0}
+.logo-name{font:italic 700 1.28rem/1 Georgia,'Times New Roman',serif;letter-spacing:.04em;color:var(--text)}
+.logo-rule{position:relative;display:block;height:2px;background:var(--orange);margin-right:7px}
+.logo-rule::after{content:"";position:absolute;right:-7px;top:-3px;border:4px solid transparent;border-right:0;border-left:6px solid var(--orange)}
+.logo-sub{font:400 .58rem/1 'Courier New',Courier,monospace;letter-spacing:.62em;color:var(--gold)}
+.site-footer .logo-m{width:42px}
+/* gradients and glows: orange + gold only */
+.hero-photo{background:var(--grad);box-shadow:0 24px 60px rgba(255,107,43,.2)}
+.ty-check{background:var(--orange);color:var(--navy);box-shadow:0 12px 30px rgba(255,107,43,.3)}
+.cta-band{background:var(--midnight);color:var(--arctic)}
+.cta-band::before{background:radial-gradient(600px 300px at 90% 0%,rgba(255,107,43,.26),transparent 70%),radial-gradient(500px 300px at 0% 100%,rgba(196,135,58,.18),transparent 70%)}
+.cta-band p{color:var(--steel)}
+.cta-band .btn-primary{color:var(--navy)}
+.bars i{background:linear-gradient(180deg,var(--orange),color-mix(in srgb,var(--orange) 45%,transparent))}
+.stars{color:var(--gold)}
+.rev-av{background:var(--orange);color:var(--navy)}
+.alt-tag{background:rgba(10,15,30,.68)}
+.callout{border-left-color:var(--gold);background:color-mix(in srgb,var(--gold) 9%,transparent)}
+.form-error{border-color:color-mix(in srgb,var(--gold) 55%,transparent)}
+::selection{background:var(--orange);color:var(--navy)}
