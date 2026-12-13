@@ -5,7 +5,7 @@
   if (tbtn) tbtn.addEventListener('click', function () {
     var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
     root.setAttribute('data-theme', next);
-    try { localStorage.setItem('theme', next); } catch (e) {}
+    try { localStorage.setItem('md-theme', next); } catch (e) {}
   });
 
   var header = document.querySelector('.site-header');
