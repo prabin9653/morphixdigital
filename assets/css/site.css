@@ -497,3 +497,30 @@ h3,h4{font-style:normal;font-weight:700}
 .callout{border-left-color:var(--gold);background:color-mix(in srgb,var(--gold) 9%,transparent)}
 .form-error{border-color:color-mix(in srgb,var(--gold) 55%,transparent)}
 ::selection{background:var(--orange);color:var(--navy)}
+
+/* landing hero: right side split into photo (top half) and results (bottom half) */
+.hero-split{grid-template-columns:1.2fr 1fr;align-items:stretch}
+.hero-side{display:grid;grid-template-rows:1fr 1fr;gap:16px;width:100%;max-width:480px;justify-self:end;min-width:0}
+.hero-side .hero-photo{position:relative;max-width:none;justify-self:stretch;min-height:230px;padding:8px;border-radius:22px;margin:0}
+.hero-side .hero-photo picture{position:absolute;inset:8px;display:block}
+.hero-side .hero-photo img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:50% 38%;border-radius:15px}
+.hero-side .fs-1{left:18px;right:auto;bottom:18px}
+.hero-side .alt-tag{top:18px;left:18px}
+.hero-results{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:16px 20px 14px;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0}
+.hr-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:4px}
+.hr-head .eyebrow{margin:0}
+.hr-sub{font:400 .72rem/1 var(--font-m);letter-spacing:.08em;color:var(--faint)}
+.hr-row{display:flex;flex-direction:column;gap:6px;padding:9px 0;border-top:1px solid var(--line);text-decoration:none;color:inherit}
+.hr-row:first-of-type{border-top:0}
+.hr-name{font:400 .74rem/1.2 var(--font-m);letter-spacing:.04em;color:var(--muted)}
+.hr-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.hr-nums span{font-size:.72rem;line-height:1.25;color:var(--muted)}
+.hr-nums b{display:block;font:700 1.25rem/1.1 var(--font-d);font-style:normal;color:var(--text)}
+.hr-row:hover .hr-name{color:var(--cyan)}
+.hr-more{margin-top:auto;padding-top:8px;font-size:.85rem}
+@media (max-width:860px){
+  .hero-split{grid-template-columns:1fr}
+  .hero-side{grid-template-rows:auto auto;max-width:560px;justify-self:center}
+  .hero-side .hero-photo{min-height:0;height:300px}
+}
+@media (max-width:560px){.hero-side .fs-1{display:none}.hero-side .hero-photo{height:240px}.hr-nums b{font-size:1.1rem}}
