@@ -55,7 +55,7 @@
       Array.prototype.forEach.call(field.options, function (o) { if (o.text.toLowerCase() === v.toLowerCase()) field.value = o.value || o.text; });
     } else { field.value = v; }
   });
-  var camp = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].map(function (k) { return qs.get(k) ? k + '=' + qs.get(k) : ''; }).filter(Boolean).join(' ');
+  var camp = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].map(function (k) { return qs.get(k) ? k + '=' + qs.get(k) : ''; }).filter(Boolean).join(' ');
   try { if (camp) sessionStorage.setItem('md_campaign', camp); else camp = sessionStorage.getItem('md_campaign') || ''; } catch (e) {}
   f('campaign').value = camp;
   f('source_page').value = document.referrer ? document.referrer : location.pathname;
